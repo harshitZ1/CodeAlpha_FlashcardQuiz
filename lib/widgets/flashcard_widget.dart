@@ -6,18 +6,21 @@ class FlashcardWidget extends StatelessWidget {
   final String text;
   final bool showingAnswer;
   final VoidCallback onTap;
+  final VoidCallback? onLongPress;
 
-  const FlashcardWidget({
-    super.key,
-    required this.text,
-    required this.showingAnswer,
-    required this.onTap,
-  });
+ const FlashcardWidget({
+  super.key,
+  required this.text,
+  required this.showingAnswer,
+  required this.onTap,
+  this.onLongPress,
+});
 
   @override
   Widget build(BuildContext context) {
-    return GlassCard(
-      onTap: onTap,
+   return GlassCard(
+  onTap: onTap,
+  onLongPress: onLongPress,
       child: SizedBox(
         height: 260,
         child: Column(
@@ -61,14 +64,15 @@ class FlashcardWidget extends StatelessWidget {
                 ),
                 const SizedBox(width: 8),
                 Text(
-                  showingAnswer
-                      ? "Tap to view question"
-                      : "Tap card to reveal answer",
-                  style: const TextStyle(
-                    color: AppColors.subtitle,
-                    fontSize: 14,
-                  ),
-                ),
+  showingAnswer
+      ? "Tap to flip • Long press to edit"
+      : "Tap to flip • Long press to edit",
+  style: const TextStyle(
+    color: AppColors.subtitle,
+    fontSize: 14,
+    fontWeight: FontWeight.w500,
+  ),
+),
               ],
             ),
           ],

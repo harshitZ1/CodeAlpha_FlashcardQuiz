@@ -20,7 +20,7 @@ class WelcomeScreen extends StatelessWidget {
                 height: 120,
                 width: 120,
                 decoration: BoxDecoration(
-                  color: Colors.deepPurple.withOpacity(.25),
+                  color: Colors.deepPurple.withValues(alpha: .25),
                   borderRadius: BorderRadius.circular(30),
                 ),
                 child: const Icon(
