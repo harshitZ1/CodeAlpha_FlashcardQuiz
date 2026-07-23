@@ -34,6 +34,9 @@ A modern Flutter Flashcard Quiz App developed as part of the CodeAlpha Flutter D
 ### Result Dialog
 ![Result](assets/screenshots/result.png)
 
+### App Icon
+![App Icon](assets/icon/app_icon.png)
+
 ## 🛠️ Tech Stack
 
 - Flutter
