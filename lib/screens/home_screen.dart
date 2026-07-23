@@ -7,6 +7,7 @@ import 'add_flashcard_screen.dart';
 import '../models/flashcard.dart';
 import 'dart:convert';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'quiz_screen.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -307,7 +308,25 @@ Widget build(BuildContext context) {
                     ),
                   ),
                 ),
+const SizedBox(height: 20),
 
+SizedBox(
+  width: double.infinity,
+  child: ElevatedButton.icon(
+    icon: const Icon(Icons.quiz),
+    label: const Text("Start Quiz"),
+    onPressed: () {
+      Navigator.push(
+        context,
+        MaterialPageRoute(
+          builder: (_) => const QuizScreen(),
+        ),
+      );
+    },
+  ),
+),
+
+const SizedBox(height: 20),
                 const Spacer(),
 
                 FlashcardWidget(

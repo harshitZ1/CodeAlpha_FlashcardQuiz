@@ -1,17 +1,80 @@
-# flashcard_quiz_app
+# 📚 Flashcard Quiz App
 
-A new Flutter project.
+A modern Flutter Flashcard Quiz App developed as part of the CodeAlpha Flutter Development Internship.
 
-## Getting Started
+## 🚀 Features
 
-This project is a starting point for a Flutter application.
+- 📖 Add Flashcards
+- ✏️ Edit Flashcards
+- 🗑️ Delete Flashcards
+- 💾 Local Storage using SharedPreferences
+- 🎯 Quiz Mode
+- 🔀 Random Question Shuffle
+- 👀 Show / Hide Answer
+- 📊 Progress Bar
+- ✅ Correct & Wrong Tracking
+- 🎉 Result Dialog
+- 📈 Score & Accuracy
+- 🔄 Play Again Option
 
-A few resources to get you started if this is your first Flutter project:
+## 📱 Screenshots
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+### Splash Screen
+![Splash](assets/screenshots/splash.png)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### Home Screen
+![Home](assets/screenshots/home.png)
+
+### Add Flashcard Screen
+![Add Flashcard](assets/screenshots/add_flashcard.png)
+
+### Quiz Mode
+![Quiz](assets/screenshots/quiz.png)
+
+### Result Dialog
+![Result](assets/screenshots/result.png)
+
+## 🛠️ Tech Stack
+
+- Flutter
+- Dart
+- SharedPreferences
+- Material Design
+
+## 📂 Project Structure
+
+```
+lib/
+├── data/
+├── models/
+├── screens/
+├── utils/
+└── main.dart
+```
+
+## ▶️ Installation
+
+```bash
+git clone https://github.com/harshitZ1/CodeAlpha_FlashcardQuiz.git
+
+cd CodeAlpha_FlashcardQuiz
+
+flutter pub get
+
+flutter run
+```
+
+## 📦 APK
+
+Generate APK using:
+
+```bash
+flutter build apk --release
+```
+
+## 👨‍💻 Author
+
+Harshit Raj
+
+GitHub:
+https://github.com/harshitZ1
